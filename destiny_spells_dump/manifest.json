@@ -1,0 +1,3543 @@
+{
+  "total_candidates": 503,
+  "downloaded": 161,
+  "failed": 342,
+  "output_dir": "E:\\Projects\\albicon\\destiny_spells_dump",
+  "categories": {
+    "spells": {
+      "total": 460,
+      "downloaded": 119,
+      "failed": 341
+    },
+    "destiny": {
+      "total": 43,
+      "downloaded": 42,
+      "failed": 1
+    }
+  },
+  "files": [
+    {
+      "category": "destiny",
+      "name": "Adept Fiber Weaver",
+      "url": "https://render.albiononline.com/v1/destiny/Adept%20Fiber%20Weaver.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\destiny\\Adept_Fiber_Weaver.png",
+      "ok": true
+    },
+    {
+      "category": "destiny",
+      "name": "Adept Hide Tanner",
+      "url": "https://render.albiononline.com/v1/destiny/Adept%20Hide%20Tanner.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\destiny\\Adept_Hide_Tanner.png",
+      "ok": true
+    },
+    {
+      "category": "destiny",
+      "name": "Adept Ore Smelter",
+      "url": "https://render.albiononline.com/v1/destiny/Adept%20Ore%20Smelter.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\destiny\\Adept_Ore_Smelter.png",
+      "ok": true
+    },
+    {
+      "category": "destiny",
+      "name": "Adept Stone Cutter",
+      "url": "https://render.albiononline.com/v1/destiny/Adept%20Stone%20Cutter.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\destiny\\Adept_Stone_Cutter.png",
+      "ok": true
+    },
+    {
+      "category": "destiny",
+      "name": "Adept Wood Planer",
+      "url": "https://render.albiononline.com/v1/destiny/Adept%20Wood%20Planer.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\destiny\\Adept_Wood_Planer.png",
+      "ok": true
+    },
+    {
+      "category": "destiny",
+      "name": "Alchemist",
+      "url": "https://render.albiononline.com/v1/destiny/Alchemist.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\destiny\\Alchemist.png",
+      "ok": true
+    },
+    {
+      "category": "destiny",
+      "name": "Cloth Armor",
+      "url": "https://render.albiononline.com/v1/destiny/Cloth%20Armor.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\destiny\\Cloth_Armor.png",
+      "ok": true
+    },
+    {
+      "category": "destiny",
+      "name": "Cloth Armor Fighter",
+      "url": "https://render.albiononline.com/v1/destiny/Cloth%20Armor%20Fighter.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\destiny\\Cloth_Armor_Fighter.png",
+      "ok": true
+    },
+    {
+      "category": "destiny",
+      "name": "Elder Fiber Weaver",
+      "url": "https://render.albiononline.com/v1/destiny/Elder%20Fiber%20Weaver.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\destiny\\Elder_Fiber_Weaver.png",
+      "ok": true
+    },
+    {
+      "category": "destiny",
+      "name": "Elder Hide Tanner",
+      "url": "https://render.albiononline.com/v1/destiny/Elder%20Hide%20Tanner.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\destiny\\Elder_Hide_Tanner.png",
+      "ok": true
+    },
+    {
+      "category": "destiny",
+      "name": "Elder Ore Smelter",
+      "url": "https://render.albiononline.com/v1/destiny/Elder%20Ore%20Smelter.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\destiny\\Elder_Ore_Smelter.png",
+      "ok": true
+    },
+    {
+      "category": "destiny",
+      "name": "Elder Stone Cutter",
+      "url": "https://render.albiononline.com/v1/destiny/Elder%20Stone%20Cutter.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\destiny\\Elder_Stone_Cutter.png",
+      "ok": true
+    },
+    {
+      "category": "destiny",
+      "name": "Elder Wood Planer",
+      "url": "https://render.albiononline.com/v1/destiny/Elder%20Wood%20Planer.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\destiny\\Elder_Wood_Planer.png",
+      "ok": true
+    },
+    {
+      "category": "destiny",
+      "name": "Expert Fiber Weaver",
+      "url": "https://render.albiononline.com/v1/destiny/Expert%20Fiber%20Weaver.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\destiny\\Expert_Fiber_Weaver.png",
+      "ok": true
+    },
+    {
+      "category": "destiny",
+      "name": "Expert Hide Tanner",
+      "url": "https://render.albiononline.com/v1/destiny/Expert%20Hide%20Tanner.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\destiny\\Expert_Hide_Tanner.png",
+      "ok": true
+    },
+    {
+      "category": "destiny",
+      "name": "Expert Ore Smelter",
+      "url": "https://render.albiononline.com/v1/destiny/Expert%20Ore%20Smelter.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\destiny\\Expert_Ore_Smelter.png",
+      "ok": true
+    },
+    {
+      "category": "destiny",
+      "name": "Expert Stone Cutter",
+      "url": "https://render.albiononline.com/v1/destiny/Expert%20Stone%20Cutter.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\destiny\\Expert_Stone_Cutter.png",
+      "ok": true
+    },
+    {
+      "category": "destiny",
+      "name": "Expert Wood Planer",
+      "url": "https://render.albiononline.com/v1/destiny/Expert%20Wood%20Planer.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\destiny\\Expert_Wood_Planer.png",
+      "ok": true
+    },
+    {
+      "category": "destiny",
+      "name": "Fishing Specialist",
+      "url": "https://render.albiononline.com/v1/destiny/Fishing%20Specialist.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\destiny\\Fishing_Specialist.png",
+      "ok": true
+    },
+    {
+      "category": "destiny",
+      "name": "Grandmaster Fiber Weaver",
+      "url": "https://render.albiononline.com/v1/destiny/Grandmaster%20Fiber%20Weaver.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\destiny\\Grandmaster_Fiber_Weaver.png",
+      "ok": true
+    },
+    {
+      "category": "destiny",
+      "name": "Grandmaster Hide Tanner",
+      "url": "https://render.albiononline.com/v1/destiny/Grandmaster%20Hide%20Tanner.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\destiny\\Grandmaster_Hide_Tanner.png",
+      "ok": true
+    },
+    {
+      "category": "destiny",
+      "name": "Grandmaster Ore Smelter",
+      "url": "https://render.albiononline.com/v1/destiny/Grandmaster%20Ore%20Smelter.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\destiny\\Grandmaster_Ore_Smelter.png",
+      "ok": true
+    },
+    {
+      "category": "destiny",
+      "name": "Grandmaster Stone Cutter",
+      "url": "https://render.albiononline.com/v1/destiny/Grandmaster%20Stone%20Cutter.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\destiny\\Grandmaster_Stone_Cutter.png",
+      "ok": true
+    },
+    {
+      "category": "destiny",
+      "name": "Grandmaster Wood Planer",
+      "url": "https://render.albiononline.com/v1/destiny/Grandmaster%20Wood%20Planer.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\destiny\\Grandmaster_Wood_Planer.png",
+      "ok": true
+    },
+    {
+      "category": "destiny",
+      "name": "Journeyman Hunter's Lodge Crafter",
+      "url": "https://render.albiononline.com/v1/destiny/Journeyman%20Hunter%27s%20Lodge%20Crafter.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\destiny\\Journeyman_Hunter's_Lodge_Crafter.png",
+      "ok": true
+    },
+    {
+      "category": "destiny",
+      "name": "Journeyman Leather Armor Fighter",
+      "url": "https://render.albiononline.com/v1/destiny/Journeyman%20Leather%20Armor%20Fighter.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\destiny\\Journeyman_Leather_Armor_Fighter.png",
+      "ok": true
+    },
+    {
+      "category": "destiny",
+      "name": "Journeyman Mage's Tower Crafter",
+      "url": "https://render.albiononline.com/v1/destiny/Journeyman%20Mage%27s%20Tower%20Crafter.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\destiny\\Journeyman_Mage's_Tower_Crafter.png",
+      "ok": true
+    },
+    {
+      "category": "destiny",
+      "name": "Journeyman Plate Armor Fighter",
+      "url": "https://render.albiononline.com/v1/destiny/Journeyman%20Plate%20Armor%20Fighter.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\destiny\\Journeyman_Plate_Armor_Fighter.png",
+      "ok": true
+    },
+    {
+      "category": "destiny",
+      "name": "Journeyman Refiner",
+      "url": "https://render.albiononline.com/v1/destiny/Journeyman%20Refiner.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\destiny\\Journeyman_Refiner.png",
+      "ok": true
+    },
+    {
+      "category": "destiny",
+      "name": "Journeyman Toolmaker",
+      "url": "https://render.albiononline.com/v1/destiny/Journeyman%20Toolmaker.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\destiny\\Journeyman_Toolmaker.png",
+      "ok": true
+    },
+    {
+      "category": "destiny",
+      "name": "Journeyman Warrior's Forge Crafter",
+      "url": "https://render.albiononline.com/v1/destiny/Journeyman%20Warrior%27s%20Forge%20Crafter.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\destiny\\Journeyman_Warrior's_Forge_Crafter.png",
+      "ok": true
+    },
+    {
+      "category": "destiny",
+      "name": "Leather Armor",
+      "url": "https://render.albiononline.com/v1/destiny/Leather%20Armor.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\destiny\\Leather_Armor.png",
+      "ok": true
+    },
+    {
+      "category": "destiny",
+      "name": "Master Fiber Weaver",
+      "url": "https://render.albiononline.com/v1/destiny/Master%20Fiber%20Weaver.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\destiny\\Master_Fiber_Weaver.png",
+      "ok": true
+    },
+    {
+      "category": "destiny",
+      "name": "Master Hide Tanner",
+      "url": "https://render.albiononline.com/v1/destiny/Master%20Hide%20Tanner.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\destiny\\Master_Hide_Tanner.png",
+      "ok": true
+    },
+    {
+      "category": "destiny",
+      "name": "Master Ore Smelter",
+      "url": "https://render.albiononline.com/v1/destiny/Master%20Ore%20Smelter.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\destiny\\Master_Ore_Smelter.png",
+      "ok": true
+    },
+    {
+      "category": "destiny",
+      "name": "Master Stone Cutter",
+      "url": "https://render.albiononline.com/v1/destiny/Master%20Stone%20Cutter.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\destiny\\Master_Stone_Cutter.png",
+      "ok": true
+    },
+    {
+      "category": "destiny",
+      "name": "Master Wood Planer",
+      "url": "https://render.albiononline.com/v1/destiny/Master%20Wood%20Planer.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\destiny\\Master_Wood_Planer.png",
+      "ok": true
+    },
+    {
+      "category": "destiny",
+      "name": "Plate Armor",
+      "url": "https://render.albiononline.com/v1/destiny/Plate%20Armor.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\destiny\\Plate_Armor.png",
+      "ok": true
+    },
+    {
+      "category": "destiny",
+      "name": "Shield Fighter",
+      "url": "https://render.albiononline.com/v1/destiny/Shield%20Fighter.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\destiny\\Shield_Fighter.png",
+      "ok": true
+    },
+    {
+      "category": "destiny",
+      "name": "Tome Fighter",
+      "url": "https://render.albiononline.com/v1/destiny/Tome%20Fighter.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\destiny\\Tome_Fighter.png",
+      "ok": true
+    },
+    {
+      "category": "destiny",
+      "name": "Torch Fighter",
+      "url": "https://render.albiononline.com/v1/destiny/Torch%20Fighter.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\destiny\\Torch_Fighter.png",
+      "ok": true
+    },
+    {
+      "category": "destiny",
+      "name": "Trainee Gatherer",
+      "url": "https://render.albiononline.com/v1/destiny/Trainee%20Gatherer.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\destiny\\Trainee_Gatherer.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Aftershock",
+      "url": "https://render.albiononline.com/v1/spell/Aftershock.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Aftershock.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Aggression",
+      "url": "https://render.albiononline.com/v1/spell/Aggression.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Aggression.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Ambush",
+      "url": "https://render.albiononline.com/v1/spell/Ambush.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Ambush.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Ascended",
+      "url": "https://render.albiononline.com/v1/spell/Ascended.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Ascended.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Authority",
+      "url": "https://render.albiononline.com/v1/spell/Authority.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Authority.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Avalanche",
+      "url": "https://render.albiononline.com/v1/spell/Avalanche.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Avalanche.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Bane",
+      "url": "https://render.albiononline.com/v1/spell/Bane.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Bane.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Berserk",
+      "url": "https://render.albiononline.com/v1/spell/Berserk.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Berserk.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Blink",
+      "url": "https://render.albiononline.com/v1/spell/Blink.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Blink.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Block",
+      "url": "https://render.albiononline.com/v1/spell/Block.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Block.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Bloodlust",
+      "url": "https://render.albiononline.com/v1/spell/Bloodlust.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Bloodlust.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Brambleseed",
+      "url": "https://render.albiononline.com/v1/spell/Brambleseed.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Brambleseed.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Breakthrough",
+      "url": "https://render.albiononline.com/v1/spell/Breakthrough.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Breakthrough.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Bulwark",
+      "url": "https://render.albiononline.com/v1/spell/Bulwark.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Bulwark.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Burn",
+      "url": "https://render.albiononline.com/v1/spell/Burn.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Burn.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Calmness",
+      "url": "https://render.albiononline.com/v1/spell/Calmness.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Calmness.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Caltrops",
+      "url": "https://render.albiononline.com/v1/spell/Caltrops.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Caltrops.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Cartwheel",
+      "url": "https://render.albiononline.com/v1/spell/Cartwheel.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Cartwheel.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Cataclysm",
+      "url": "https://render.albiononline.com/v1/spell/Cataclysm.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Cataclysm.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Charge",
+      "url": "https://render.albiononline.com/v1/spell/Charge.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Charge.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Charge!",
+      "url": "https://render.albiononline.com/v1/spell/Charge!.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Charge!.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Cleanse",
+      "url": "https://render.albiononline.com/v1/spell/Cleanse.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Cleanse.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Cocoon",
+      "url": "https://render.albiononline.com/v1/spell/Cocoon.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Cocoon.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Combustion",
+      "url": "https://render.albiononline.com/v1/spell/Combustion.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Combustion.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Concentration",
+      "url": "https://render.albiononline.com/v1/spell/Concentration.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Concentration.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Counter",
+      "url": "https://render.albiononline.com/v1/spell/Counter.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Counter.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Courier",
+      "url": "https://render.albiononline.com/v1/spell/Courier.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Courier.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Cripple",
+      "url": "https://render.albiononline.com/v1/spell/Cripple.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Cripple.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Desecrate",
+      "url": "https://render.albiononline.com/v1/spell/Desecrate.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Desecrate.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Distortion",
+      "url": "https://render.albiononline.com/v1/spell/Distortion.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Distortion.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Dodge",
+      "url": "https://render.albiononline.com/v1/spell/Dodge.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Dodge.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "ENERGYBURST_CHANNEL",
+      "url": "https://render.albiononline.com/v1/spell/ENERGYBURST_CHANNEL.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\ENERGYBURST_CHANNEL.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Efficiency",
+      "url": "https://render.albiononline.com/v1/spell/Efficiency.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Efficiency.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Energetic",
+      "url": "https://render.albiononline.com/v1/spell/Energetic.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Energetic.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Firebreath",
+      "url": "https://render.albiononline.com/v1/spell/Firebreath.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Firebreath.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Flight",
+      "url": "https://render.albiononline.com/v1/spell/Flight.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Flight.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Fling",
+      "url": "https://render.albiononline.com/v1/spell/Fling.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Fling.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Frazzle",
+      "url": "https://render.albiononline.com/v1/spell/Frazzle.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Frazzle.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Frost",
+      "url": "https://render.albiononline.com/v1/spell/Frost.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Frost.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Fury",
+      "url": "https://render.albiononline.com/v1/spell/Fury.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Fury.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "GROUNDDASH",
+      "url": "https://render.albiononline.com/v1/spell/GROUNDDASH.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\GROUNDDASH.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Giant",
+      "url": "https://render.albiononline.com/v1/spell/Giant.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Giant.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Groundbreaker",
+      "url": "https://render.albiononline.com/v1/spell/Groundbreaker.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Groundbreaker.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Grudge",
+      "url": "https://render.albiononline.com/v1/spell/Grudge.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Grudge.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "HASTE",
+      "url": "https://render.albiononline.com/v1/spell/HASTE.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\HASTE.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Hail",
+      "url": "https://render.albiononline.com/v1/spell/Hail.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Hail.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Hamstring",
+      "url": "https://render.albiononline.com/v1/spell/Hamstring.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Hamstring.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Harpoon",
+      "url": "https://render.albiononline.com/v1/spell/Harpoon.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Harpoon.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Hop",
+      "url": "https://render.albiononline.com/v1/spell/Hop.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Hop.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Hover",
+      "url": "https://render.albiononline.com/v1/spell/Hover.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Hover.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Howl",
+      "url": "https://render.albiononline.com/v1/spell/Howl.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Howl.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Hurricane",
+      "url": "https://render.albiononline.com/v1/spell/Hurricane.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Hurricane.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Hush",
+      "url": "https://render.albiononline.com/v1/spell/Hush.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Hush.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Ignite",
+      "url": "https://render.albiononline.com/v1/spell/Ignite.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Ignite.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Impaler",
+      "url": "https://render.albiononline.com/v1/spell/Impaler.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Impaler.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Interrupt",
+      "url": "https://render.albiononline.com/v1/spell/Interrupt.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Interrupt.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Invisibility",
+      "url": "https://render.albiononline.com/v1/spell/Invisibility.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Invisibility.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Judgment",
+      "url": "https://render.albiononline.com/v1/spell/Judgment.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Judgment.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Knockout",
+      "url": "https://render.albiononline.com/v1/spell/Knockout.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Knockout.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Levitate",
+      "url": "https://render.albiononline.com/v1/spell/Levitate.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Levitate.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "MOUNTSPELL_JUGGERNAUT_GROUND_SMASH",
+      "url": "https://render.albiononline.com/v1/spell/MOUNTSPELL_JUGGERNAUT_GROUND_SMASH.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\MOUNTSPELL_JUGGERNAUT_GROUND_SMASH.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Meditation",
+      "url": "https://render.albiononline.com/v1/spell/Meditation.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Meditation.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Meteor",
+      "url": "https://render.albiononline.com/v1/spell/Meteor.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Meteor.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Mimic",
+      "url": "https://render.albiononline.com/v1/spell/Mimic.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Mimic.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Multishot",
+      "url": "https://render.albiononline.com/v1/spell/Multishot.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Multishot.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "OUTOFCOMBATHEAL",
+      "url": "https://render.albiononline.com/v1/spell/OUTOFCOMBATHEAL.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\OUTOFCOMBATHEAL.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Opportunist",
+      "url": "https://render.albiononline.com/v1/spell/Opportunist.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Opportunist.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "PARRY",
+      "url": "https://render.albiononline.com/v1/spell/PARRY.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\PARRY.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "PASSIVE_HEALTHCHANCE_AXE",
+      "url": "https://render.albiononline.com/v1/spell/PASSIVE_HEALTHCHANCE_AXE.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\PASSIVE_HEALTHCHANCE_AXE.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "PASSIVE_HEALTHCHANCE_DAGGER",
+      "url": "https://render.albiononline.com/v1/spell/PASSIVE_HEALTHCHANCE_DAGGER.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\PASSIVE_HEALTHCHANCE_DAGGER.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "PASSIVE_HEALTHCHANCE_HAMMER",
+      "url": "https://render.albiononline.com/v1/spell/PASSIVE_HEALTHCHANCE_HAMMER.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\PASSIVE_HEALTHCHANCE_HAMMER.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "PASSIVE_HEALTHCHANCE_MACE",
+      "url": "https://render.albiononline.com/v1/spell/PASSIVE_HEALTHCHANCE_MACE.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\PASSIVE_HEALTHCHANCE_MACE.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "PASSIVE_HEALTHCHANCE_QUARTERSTAFF",
+      "url": "https://render.albiononline.com/v1/spell/PASSIVE_HEALTHCHANCE_QUARTERSTAFF.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\PASSIVE_HEALTHCHANCE_QUARTERSTAFF.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "PASSIVE_HEALTHCHANCE_SPEAR",
+      "url": "https://render.albiononline.com/v1/spell/PASSIVE_HEALTHCHANCE_SPEAR.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\PASSIVE_HEALTHCHANCE_SPEAR.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Polymorph",
+      "url": "https://render.albiononline.com/v1/spell/Polymorph.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Polymorph.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Pounce",
+      "url": "https://render.albiononline.com/v1/spell/Pounce.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Pounce.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Premonition",
+      "url": "https://render.albiononline.com/v1/spell/Premonition.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Premonition.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Purge",
+      "url": "https://render.albiononline.com/v1/spell/Purge.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Purge.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Pushback",
+      "url": "https://render.albiononline.com/v1/spell/Pushback.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Pushback.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Pyroblast",
+      "url": "https://render.albiononline.com/v1/spell/Pyroblast.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Pyroblast.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Rage",
+      "url": "https://render.albiononline.com/v1/spell/Rage.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Rage.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Reawaken",
+      "url": "https://render.albiononline.com/v1/spell/Reawaken.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Reawaken.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Rejuvenation",
+      "url": "https://render.albiononline.com/v1/spell/Rejuvenation.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Rejuvenation.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Requite",
+      "url": "https://render.albiononline.com/v1/spell/Requite.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Requite.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Retaliate",
+      "url": "https://render.albiononline.com/v1/spell/Retaliate.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Retaliate.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Revitalize",
+      "url": "https://render.albiononline.com/v1/spell/Revitalize.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Revitalize.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Rockfall",
+      "url": "https://render.albiononline.com/v1/spell/Rockfall.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Rockfall.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Rushdown",
+      "url": "https://render.albiononline.com/v1/spell/Rushdown.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Rushdown.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "SEPARATING_SLAM",
+      "url": "https://render.albiononline.com/v1/spell/SEPARATING_SLAM.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\SEPARATING_SLAM.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "SKILLSHOT_FIREBALL",
+      "url": "https://render.albiononline.com/v1/spell/SKILLSHOT_FIREBALL.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\SKILLSHOT_FIREBALL.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "SKULLCURSE",
+      "url": "https://render.albiononline.com/v1/spell/SKULLCURSE.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\SKULLCURSE.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "SPLITTINGSLASH",
+      "url": "https://render.albiononline.com/v1/spell/SPLITTINGSLASH.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\SPLITTINGSLASH.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Sacrifice",
+      "url": "https://render.albiononline.com/v1/spell/Sacrifice.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Sacrifice.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Salvation",
+      "url": "https://render.albiononline.com/v1/spell/Salvation.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Salvation.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Sandstorm",
+      "url": "https://render.albiononline.com/v1/spell/Sandstorm.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Sandstorm.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Shatter",
+      "url": "https://render.albiononline.com/v1/spell/Shatter.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Shatter.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Shockwave",
+      "url": "https://render.albiononline.com/v1/spell/Shockwave.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Shockwave.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Smite",
+      "url": "https://render.albiononline.com/v1/spell/Smite.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Smite.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Smokebomb",
+      "url": "https://render.albiononline.com/v1/spell/Smokebomb.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Smokebomb.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Smokescreen",
+      "url": "https://render.albiononline.com/v1/spell/Smokescreen.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Smokescreen.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Spite",
+      "url": "https://render.albiononline.com/v1/spell/Spite.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Spite.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Sprint",
+      "url": "https://render.albiononline.com/v1/spell/Sprint.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Sprint.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Steadfast",
+      "url": "https://render.albiononline.com/v1/spell/Steadfast.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Steadfast.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Swiftness",
+      "url": "https://render.albiononline.com/v1/spell/Swiftness.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Swiftness.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Swipes",
+      "url": "https://render.albiononline.com/v1/spell/Swipes.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Swipes.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Tackle",
+      "url": "https://render.albiononline.com/v1/spell/Tackle.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Tackle.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Taunt",
+      "url": "https://render.albiononline.com/v1/spell/Taunt.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Taunt.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Tenacity",
+      "url": "https://render.albiononline.com/v1/spell/Tenacity.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Tenacity.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Tornado",
+      "url": "https://render.albiononline.com/v1/spell/Tornado.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Tornado.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Toughness",
+      "url": "https://render.albiononline.com/v1/spell/Toughness.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Toughness.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Untouchable",
+      "url": "https://render.albiononline.com/v1/spell/Untouchable.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Untouchable.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Vanisher",
+      "url": "https://render.albiononline.com/v1/spell/Vanisher.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Vanisher.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Vendetta",
+      "url": "https://render.albiononline.com/v1/spell/Vendetta.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Vendetta.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "WEAPON_SILENCE",
+      "url": "https://render.albiononline.com/v1/spell/WEAPON_SILENCE.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\WEAPON_SILENCE.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Wanderlust",
+      "url": "https://render.albiononline.com/v1/spell/Wanderlust.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Wanderlust.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Weakening",
+      "url": "https://render.albiononline.com/v1/spell/Weakening.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Weakening.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Well-Prepared",
+      "url": "https://render.albiononline.com/v1/spell/Well-Prepared.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Well-Prepared.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Whirlwind",
+      "url": "https://render.albiononline.com/v1/spell/Whirlwind.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Whirlwind.png",
+      "ok": true
+    },
+    {
+      "category": "spells",
+      "name": "Zig",
+      "url": "https://render.albiononline.com/v1/spell/Zig.png?size=217&locale=en",
+      "file": "destiny_spells_dump\\spells\\Zig.png",
+      "ok": true
+    }
+  ],
+  "failures": [
+    {
+      "category": "destiny",
+      "name": "Trainee Craftsman",
+      "url": "https://render.albiononline.com/v1/destiny/Trainee%20Craftsman.png?size=217&locale=en",
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "category": "spells",
+      "name": "Adapting Matter",
+      "url": "https://render.albiononline.com/v1/spell/Adapting Matter.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Adapting Matter.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Adrenaline Boost",
+      "url": "https://render.albiononline.com/v1/spell/Adrenaline Boost.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Adrenaline Boost.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Adrenaline Driven Charity",
+      "url": "https://render.albiononline.com/v1/spell/Adrenaline Driven Charity.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Adrenaline Driven Charity.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Aggressive Caster",
+      "url": "https://render.albiononline.com/v1/spell/Aggressive Caster.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Aggressive Caster.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Aggressive Rush",
+      "url": "https://render.albiononline.com/v1/spell/Aggressive Rush.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Aggressive Rush.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Air Compressor",
+      "url": "https://render.albiononline.com/v1/spell/Air Compressor.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Air Compressor.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Altered Beast",
+      "url": "https://render.albiononline.com/v1/spell/Altered Beast.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Altered Beast.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Anguished Soul",
+      "url": "https://render.albiononline.com/v1/spell/Anguished Soul.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Anguished Soul.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Arcane Orb",
+      "url": "https://render.albiononline.com/v1/spell/Arcane Orb.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Arcane Orb.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Arcane Protection",
+      "url": "https://render.albiononline.com/v1/spell/Arcane Protection.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Arcane Protection.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Area of Decay",
+      "url": "https://render.albiononline.com/v1/spell/Area of Decay.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Area of Decay.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Armor Piercer",
+      "url": "https://render.albiononline.com/v1/spell/Armor Piercer.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Armor Piercer.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Artillery Fire",
+      "url": "https://render.albiononline.com/v1/spell/Artillery Fire.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Artillery Fire.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Assassin Spirit",
+      "url": "https://render.albiononline.com/v1/spell/Assassin Spirit.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Assassin Spirit.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Attack Speed",
+      "url": "https://render.albiononline.com/v1/spell/Attack Speed.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Attack Speed.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Auto Fire",
+      "url": "https://render.albiononline.com/v1/spell/Auto Fire.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Auto Fire.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Avalonian Beam",
+      "url": "https://render.albiononline.com/v1/spell/Avalonian Beam.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Avalonian Beam.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Backhand Strike",
+      "url": "https://render.albiononline.com/v1/spell/Backhand Strike.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Backhand Strike.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Balanced Mind",
+      "url": "https://render.albiononline.com/v1/spell/Balanced Mind.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Balanced Mind.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Ballista Support Fire",
+      "url": "https://render.albiononline.com/v1/spell/Ballista Support Fire.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Ballista Support Fire.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Barbed Roots",
+      "url": "https://render.albiononline.com/v1/spell/Barbed Roots.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Barbed Roots.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Bash Knee",
+      "url": "https://render.albiononline.com/v1/spell/Bash Knee.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Bash Knee.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Battle Frenzy",
+      "url": "https://render.albiononline.com/v1/spell/Battle Frenzy.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Battle Frenzy.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Battle Howl",
+      "url": "https://render.albiononline.com/v1/spell/Battle Howl.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Battle Howl.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Battle Mount Gallop",
+      "url": "https://render.albiononline.com/v1/spell/Battle Mount Gallop.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Battle Mount Gallop.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Battle Rush",
+      "url": "https://render.albiononline.com/v1/spell/Battle Rush.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Battle Rush.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Beetle Buzz",
+      "url": "https://render.albiononline.com/v1/spell/Beetle Buzz.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Beetle Buzz.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Black Hole",
+      "url": "https://render.albiononline.com/v1/spell/Black Hole.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Black Hole.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Blade Cyclone",
+      "url": "https://render.albiononline.com/v1/spell/Blade Cyclone.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Blade Cyclone.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Blazing Geyser",
+      "url": "https://render.albiononline.com/v1/spell/Blazing Geyser.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Blazing Geyser.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Blessed Aurora",
+      "url": "https://render.albiononline.com/v1/spell/Blessed Aurora.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Blessed Aurora.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Blind Spot",
+      "url": "https://render.albiononline.com/v1/spell/Blind Spot.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Blind Spot.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Blood Bandit",
+      "url": "https://render.albiononline.com/v1/spell/Blood Bandit.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Blood Bandit.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Blood Ritual",
+      "url": "https://render.albiononline.com/v1/spell/Blood Ritual.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Blood Ritual.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Bloodthirsty Blade",
+      "url": "https://render.albiononline.com/v1/spell/Bloodthirsty Blade.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Bloodthirsty Blade.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Bloody Reap",
+      "url": "https://render.albiononline.com/v1/spell/Bloody Reap.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Bloody Reap.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Boulder Crash",
+      "url": "https://render.albiononline.com/v1/spell/Boulder Crash.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Boulder Crash.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Bramble Barrier",
+      "url": "https://render.albiononline.com/v1/spell/Bramble Barrier.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Bramble Barrier.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Break Free",
+      "url": "https://render.albiononline.com/v1/spell/Break Free.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Break Free.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Break Through",
+      "url": "https://render.albiononline.com/v1/spell/Break Through.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Break Through.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Burning Field",
+      "url": "https://render.albiononline.com/v1/spell/Burning Field.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Burning Field.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Calling of the Marsh",
+      "url": "https://render.albiononline.com/v1/spell/Calling of the Marsh.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Calling of the Marsh.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Celestial Sphere",
+      "url": "https://render.albiononline.com/v1/spell/Celestial Sphere.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Celestial Sphere.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Chain Lightning",
+      "url": "https://render.albiononline.com/v1/spell/Chain Lightning.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Chain Lightning.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Chain Missile",
+      "url": "https://render.albiononline.com/v1/spell/Chain Missile.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Chain Missile.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Chain Slash",
+      "url": "https://render.albiononline.com/v1/spell/Chain Slash.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Chain Slash.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Circle of Inspiration",
+      "url": "https://render.albiononline.com/v1/spell/Circle of Inspiration.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Circle of Inspiration.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Circle of Life",
+      "url": "https://render.albiononline.com/v1/spell/Circle of Life.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Circle of Life.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Cleanse Heal",
+      "url": "https://render.albiononline.com/v1/spell/Cleanse Heal.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Cleanse Heal.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Cold Flame",
+      "url": "https://render.albiononline.com/v1/spell/Cold Flame.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Cold Flame.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Concussive Combo",
+      "url": "https://render.albiononline.com/v1/spell/Concussive Combo.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Concussive Combo.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Corrupting Steel",
+      "url": "https://render.albiononline.com/v1/spell/Corrupting Steel.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Corrupting Steel.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Cracked Earth",
+      "url": "https://render.albiononline.com/v1/spell/Cracked Earth.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Cracked Earth.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Create Opening",
+      "url": "https://render.albiononline.com/v1/spell/Create Opening.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Create Opening.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Crescent Slash",
+      "url": "https://render.albiononline.com/v1/spell/Crescent Slash.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Crescent Slash.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Crystal Beam",
+      "url": "https://render.albiononline.com/v1/spell/Crystal Beam.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Crystal Beam.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Cursed Beam",
+      "url": "https://render.albiononline.com/v1/spell/Cursed Beam.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Cursed Beam.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Cursed Sickle",
+      "url": "https://render.albiononline.com/v1/spell/Cursed Sickle.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Cursed Sickle.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Cursed Tar",
+      "url": "https://render.albiononline.com/v1/spell/Cursed Tar.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Cursed Tar.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Dark Matter",
+      "url": "https://render.albiononline.com/v1/spell/Dark Matter.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Dark Matter.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Dark Sphere",
+      "url": "https://render.albiononline.com/v1/spell/Dark Sphere.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Dark Sphere.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Dawnbird Transformation",
+      "url": "https://render.albiononline.com/v1/spell/Dawnbird Transformation.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Dawnbird Transformation.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Deadly Chop",
+      "url": "https://render.albiononline.com/v1/spell/Deadly Chop.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Deadly Chop.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Deadly Shot",
+      "url": "https://render.albiononline.com/v1/spell/Deadly Shot.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Deadly Shot.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Deadly Swipe",
+      "url": "https://render.albiononline.com/v1/spell/Deadly Swipe.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Deadly Swipe.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Death Curse",
+      "url": "https://render.albiononline.com/v1/spell/Death Curse.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Death Curse.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Deathward Climax",
+      "url": "https://render.albiononline.com/v1/spell/Deathward Climax.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Deathward Climax.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Deep Cuts",
+      "url": "https://render.albiononline.com/v1/spell/Deep Cuts.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Deep Cuts.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Deep Leap",
+      "url": "https://render.albiononline.com/v1/spell/Deep Leap.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Deep Leap.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Defenseless Rush",
+      "url": "https://render.albiononline.com/v1/spell/Defenseless Rush.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Defenseless Rush.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Defensive Blow",
+      "url": "https://render.albiononline.com/v1/spell/Defensive Blow.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Defensive Blow.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Defensive Slam",
+      "url": "https://render.albiononline.com/v1/spell/Defensive Slam.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Defensive Slam.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Delayed Teleport",
+      "url": "https://render.albiononline.com/v1/spell/Delayed Teleport.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Delayed Teleport.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Demon Arrow",
+      "url": "https://render.albiononline.com/v1/spell/Demon Arrow.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Demon Arrow.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Desert Breeze",
+      "url": "https://render.albiononline.com/v1/spell/Desert Breeze.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Desert Breeze.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Desperate Prayer",
+      "url": "https://render.albiononline.com/v1/spell/Desperate Prayer.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Desperate Prayer.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Devastating Combo",
+      "url": "https://render.albiononline.com/v1/spell/Devastating Combo.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Devastating Combo.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Devious Trap",
+      "url": "https://render.albiononline.com/v1/spell/Devious Trap.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Devious Trap.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Displacement Immunity",
+      "url": "https://render.albiononline.com/v1/spell/Displacement Immunity.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Displacement Immunity.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Divine Engine",
+      "url": "https://render.albiononline.com/v1/spell/Divine Engine.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Divine Engine.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Divine Intervention",
+      "url": "https://render.albiononline.com/v1/spell/Divine Intervention.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Divine Intervention.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Divine Protection",
+      "url": "https://render.albiononline.com/v1/spell/Divine Protection.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Divine Protection.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Dragon Leap",
+      "url": "https://render.albiononline.com/v1/spell/Dragon Leap.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Dragon Leap.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Dynamic Defense",
+      "url": "https://render.albiononline.com/v1/spell/Dynamic Defense.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Dynamic Defense.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Earth Crusher",
+      "url": "https://render.albiononline.com/v1/spell/Earth Crusher.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Earth Crusher.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Earth Shatter",
+      "url": "https://render.albiononline.com/v1/spell/Earth Shatter.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Earth Shatter.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Earth Tornado",
+      "url": "https://render.albiononline.com/v1/spell/Earth Tornado.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Earth Tornado.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Elbow Smash",
+      "url": "https://render.albiononline.com/v1/spell/Elbow Smash.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Elbow Smash.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Electric Discharge",
+      "url": "https://render.albiononline.com/v1/spell/Electric Discharge.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Electric Discharge.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Electric Field",
+      "url": "https://render.albiononline.com/v1/spell/Electric Field.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Electric Field.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Emergency Shield",
+      "url": "https://render.albiononline.com/v1/spell/Emergency Shield.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Emergency Shield.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Empowering Beam",
+      "url": "https://render.albiononline.com/v1/spell/Empowering Beam.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Empowering Beam.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Enchanted Quiver",
+      "url": "https://render.albiononline.com/v1/spell/Enchanted Quiver.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Enchanted Quiver.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Energetic Sprint",
+      "url": "https://render.albiononline.com/v1/spell/Energetic Sprint.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Energetic Sprint.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Energy Cloud",
+      "url": "https://render.albiononline.com/v1/spell/Energy Cloud.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Energy Cloud.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Energy Emission",
+      "url": "https://render.albiononline.com/v1/spell/Energy Emission.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Energy Emission.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Energy Reserve",
+      "url": "https://render.albiononline.com/v1/spell/Energy Reserve.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Energy Reserve.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Energy Shield",
+      "url": "https://render.albiononline.com/v1/spell/Energy Shield.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Energy Shield.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Energy Source",
+      "url": "https://render.albiononline.com/v1/spell/Energy Source.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Energy Source.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Enfeeble Aura",
+      "url": "https://render.albiononline.com/v1/spell/Enfeeble Aura.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Enfeeble Aura.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Enfeeble Blades",
+      "url": "https://render.albiononline.com/v1/spell/Enfeeble Blades.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Enfeeble Blades.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Enigma Blade",
+      "url": "https://render.albiononline.com/v1/spell/Enigma Blade.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Enigma Blade.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Ent's Blessing",
+      "url": "https://render.albiononline.com/v1/spell/Ent's Blessing.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. \"/v1/spell/Ent's Blessing.png?size=217&locale=en\" (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Evasive Jump",
+      "url": "https://render.albiononline.com/v1/spell/Evasive Jump.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Evasive Jump.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Everlasting Spirit",
+      "url": "https://render.albiononline.com/v1/spell/Everlasting Spirit.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Everlasting Spirit.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Exploding Shot",
+      "url": "https://render.albiononline.com/v1/spell/Exploding Shot.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Exploding Shot.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Explosive Arrows",
+      "url": "https://render.albiononline.com/v1/spell/Explosive Arrows.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Explosive Arrows.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Explosive Bolt",
+      "url": "https://render.albiononline.com/v1/spell/Explosive Bolt.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Explosive Bolt.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Explosive Mine",
+      "url": "https://render.albiononline.com/v1/spell/Explosive Mine.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Explosive Mine.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Falcon Smash",
+      "url": "https://render.albiononline.com/v1/spell/Falcon Smash.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Falcon Smash.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Fatal Blade",
+      "url": "https://render.albiononline.com/v1/spell/Fatal Blade.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Fatal Blade.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Favorable Wind",
+      "url": "https://render.albiononline.com/v1/spell/Favorable Wind.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Favorable Wind.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Fear Aura",
+      "url": "https://render.albiononline.com/v1/spell/Fear Aura.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Fear Aura.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Fearless Rush",
+      "url": "https://render.albiononline.com/v1/spell/Fearless Rush.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Fearless Rush.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Fearless Strike",
+      "url": "https://render.albiononline.com/v1/spell/Fearless Strike.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Fearless Strike.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Feral Bash",
+      "url": "https://render.albiononline.com/v1/spell/Feral Bash.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Feral Bash.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Fire Artillery",
+      "url": "https://render.albiononline.com/v1/spell/Fire Artillery.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Fire Artillery.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Fire Bolt",
+      "url": "https://render.albiononline.com/v1/spell/Fire Bolt.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Fire Bolt.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Fire Wave",
+      "url": "https://render.albiononline.com/v1/spell/Fire Wave.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Fire Wave.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Fireflash Orb",
+      "url": "https://render.albiononline.com/v1/spell/Fireflash Orb.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Fireflash Orb.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Flamboyant Defense",
+      "url": "https://render.albiononline.com/v1/spell/Flamboyant Defense.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Flamboyant Defense.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Flame Pillar",
+      "url": "https://render.albiononline.com/v1/spell/Flame Pillar.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Flame Pillar.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Flame Tornado",
+      "url": "https://render.albiononline.com/v1/spell/Flame Tornado.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Flame Tornado.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Flaming Phoenix",
+      "url": "https://render.albiononline.com/v1/spell/Flaming Phoenix.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Flaming Phoenix.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Flash of Insight",
+      "url": "https://render.albiononline.com/v1/spell/Flash of Insight.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Flash of Insight.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Fleet Footwork",
+      "url": "https://render.albiononline.com/v1/spell/Fleet Footwork.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Fleet Footwork.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Focused Run",
+      "url": "https://render.albiononline.com/v1/spell/Focused Run.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Focused Run.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Forbidden Stab",
+      "url": "https://render.albiononline.com/v1/spell/Forbidden Stab.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Forbidden Stab.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Force Field",
+      "url": "https://render.albiononline.com/v1/spell/Force Field.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Force Field.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Force Shield",
+      "url": "https://render.albiononline.com/v1/spell/Force Shield.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Force Shield.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Force of Nature",
+      "url": "https://render.albiononline.com/v1/spell/Force of Nature.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Force of Nature.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Forceful Bolts",
+      "url": "https://render.albiononline.com/v1/spell/Forceful Bolts.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Forceful Bolts.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Forceful Swing",
+      "url": "https://render.albiononline.com/v1/spell/Forceful Swing.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Forceful Swing.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Forest Vigor",
+      "url": "https://render.albiononline.com/v1/spell/Forest Vigor.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Forest Vigor.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Forest of Spears",
+      "url": "https://render.albiononline.com/v1/spell/Forest of Spears.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Forest of Spears.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Freezing Wind",
+      "url": "https://render.albiononline.com/v1/spell/Freezing Wind.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Freezing Wind.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Frost Beam",
+      "url": "https://render.albiononline.com/v1/spell/Frost Beam.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Frost Beam.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Frost Bolt",
+      "url": "https://render.albiononline.com/v1/spell/Frost Bolt.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Frost Bolt.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Frost Bomb",
+      "url": "https://render.albiononline.com/v1/spell/Frost Bomb.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Frost Bomb.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Frost Nova",
+      "url": "https://render.albiononline.com/v1/spell/Frost Nova.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Frost Nova.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Frost Shield",
+      "url": "https://render.albiononline.com/v1/spell/Frost Shield.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Frost Shield.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Frost Shot",
+      "url": "https://render.albiononline.com/v1/spell/Frost Shot.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Frost Shot.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Frost Walk",
+      "url": "https://render.albiononline.com/v1/spell/Frost Walk.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Frost Walk.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Frozen Crystal",
+      "url": "https://render.albiononline.com/v1/spell/Frozen Crystal.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Frozen Crystal.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Frozen Hell",
+      "url": "https://render.albiononline.com/v1/spell/Frozen Hell.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Frozen Hell.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Gale Dance",
+      "url": "https://render.albiononline.com/v1/spell/Gale Dance.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Gale Dance.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Generous Heal",
+      "url": "https://render.albiononline.com/v1/spell/Generous Heal.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Generous Heal.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Ghost Strike",
+      "url": "https://render.albiononline.com/v1/spell/Ghost Strike.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Ghost Strike.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Giant Steps",
+      "url": "https://render.albiononline.com/v1/spell/Giant Steps.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Giant Steps.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Grasp of the Undead",
+      "url": "https://render.albiononline.com/v1/spell/Grasp of the Undead.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Grasp of the Undead.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Gravitational Collapse",
+      "url": "https://render.albiononline.com/v1/spell/Gravitational Collapse.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Gravitational Collapse.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Ground Pound",
+      "url": "https://render.albiononline.com/v1/spell/Ground Pound.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Ground Pound.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Ground Shaker",
+      "url": "https://render.albiononline.com/v1/spell/Ground Shaker.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Ground Shaker.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Growing Rage",
+      "url": "https://render.albiononline.com/v1/spell/Growing Rage.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Growing Rage.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Guard Rune",
+      "url": "https://render.albiononline.com/v1/spell/Guard Rune.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Guard Rune.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Hard to Catch",
+      "url": "https://render.albiononline.com/v1/spell/Hard to Catch.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Hard to Catch.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Healing Sapling",
+      "url": "https://render.albiononline.com/v1/spell/Healing Sapling.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Healing Sapling.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Heavy Cleave",
+      "url": "https://render.albiononline.com/v1/spell/Heavy Cleave.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Heavy Cleave.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Heavy Slam",
+      "url": "https://render.albiononline.com/v1/spell/Heavy Slam.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Heavy Slam.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Hellfire Barrage",
+      "url": "https://render.albiononline.com/v1/spell/Hellfire Barrage.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Hellfire Barrage.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Hellfire Imp Transformation",
+      "url": "https://render.albiononline.com/v1/spell/Hellfire Imp Transformation.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Hellfire Imp Transformation.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Heroic Cleave",
+      "url": "https://render.albiononline.com/v1/spell/Heroic Cleave.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Heroic Cleave.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Heroic Fighting",
+      "url": "https://render.albiononline.com/v1/spell/Heroic Fighting.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Heroic Fighting.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Heroic Strike",
+      "url": "https://render.albiononline.com/v1/spell/Heroic Strike.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Heroic Strike.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "High Command",
+      "url": "https://render.albiononline.com/v1/spell/High Command.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/High Command.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Highland Resilience",
+      "url": "https://render.albiononline.com/v1/spell/Highland Resilience.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Highland Resilience.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Hoarfrost",
+      "url": "https://render.albiononline.com/v1/spell/Hoarfrost.png?size=217&locale=en",
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "category": "spells",
+      "name": "Holy Beam",
+      "url": "https://render.albiononline.com/v1/spell/Holy Beam.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Holy Beam.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Holy Blessing",
+      "url": "https://render.albiononline.com/v1/spell/Holy Blessing.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Holy Blessing.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Holy Explosion",
+      "url": "https://render.albiononline.com/v1/spell/Holy Explosion.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Holy Explosion.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Holy Flash",
+      "url": "https://render.albiononline.com/v1/spell/Holy Flash.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Holy Flash.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Holy Orb",
+      "url": "https://render.albiononline.com/v1/spell/Holy Orb.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Holy Orb.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Holy Touch",
+      "url": "https://render.albiononline.com/v1/spell/Holy Touch.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Holy Touch.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Hundred Striking Fists",
+      "url": "https://render.albiononline.com/v1/spell/Hundred Striking Fists.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Hundred Striking Fists.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Hunter's Mark",
+      "url": "https://render.albiononline.com/v1/spell/Hunter's Mark.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. \"/v1/spell/Hunter's Mark.png?size=217&locale=en\" (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Ice Block",
+      "url": "https://render.albiononline.com/v1/spell/Ice Block.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Ice Block.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Ice Crystal",
+      "url": "https://render.albiononline.com/v1/spell/Ice Crystal.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Ice Crystal.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Ice Shard",
+      "url": "https://render.albiononline.com/v1/spell/Ice Shard.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Ice Shard.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Ice Storm",
+      "url": "https://render.albiononline.com/v1/spell/Ice Storm.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Ice Storm.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Impairing Breath",
+      "url": "https://render.albiononline.com/v1/spell/Impairing Breath.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Impairing Breath.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Inertia Ring",
+      "url": "https://render.albiononline.com/v1/spell/Inertia Ring.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Inertia Ring.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Infected Scrapes",
+      "url": "https://render.albiononline.com/v1/spell/Infected Scrapes.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Infected Scrapes.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Infernal Boulder",
+      "url": "https://render.albiononline.com/v1/spell/Infernal Boulder.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Infernal Boulder.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Inferno Shield",
+      "url": "https://render.albiononline.com/v1/spell/Inferno Shield.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Inferno Shield.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Innate Power",
+      "url": "https://render.albiononline.com/v1/spell/Innate Power.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Innate Power.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Inner Corruption",
+      "url": "https://render.albiononline.com/v1/spell/Inner Corruption.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Inner Corruption.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Inner Focus",
+      "url": "https://render.albiononline.com/v1/spell/Inner Focus.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Inner Focus.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Inner Shadow",
+      "url": "https://render.albiononline.com/v1/spell/Inner Shadow.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Inner Shadow.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Internal Bleeding",
+      "url": "https://render.albiononline.com/v1/spell/Internal Bleeding.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Internal Bleeding.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Intimidating Aura",
+      "url": "https://render.albiononline.com/v1/spell/Intimidating Aura.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Intimidating Aura.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Intimidating Presence",
+      "url": "https://render.albiononline.com/v1/spell/Intimidating Presence.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Intimidating Presence.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Intoxicating Breath",
+      "url": "https://render.albiononline.com/v1/spell/Intoxicating Breath.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Intoxicating Breath.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Iron Breaker",
+      "url": "https://render.albiononline.com/v1/spell/Iron Breaker.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Iron Breaker.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Iron Will",
+      "url": "https://render.albiononline.com/v1/spell/Iron Will.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Iron Will.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Knockback Shot",
+      "url": "https://render.albiononline.com/v1/spell/Knockback Shot.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Knockback Shot.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Large Multishot",
+      "url": "https://render.albiononline.com/v1/spell/Large Multishot.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Large Multishot.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Life Steal Aura",
+      "url": "https://render.albiononline.com/v1/spell/Life Steal Aura.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Life Steal Aura.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Light Spark",
+      "url": "https://render.albiononline.com/v1/spell/Light Spark.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Light Spark.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Lightning Storm",
+      "url": "https://render.albiononline.com/v1/spell/Lightning Storm.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Lightning Storm.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Lingering Power",
+      "url": "https://render.albiononline.com/v1/spell/Lingering Power.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Lingering Power.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Living Armor",
+      "url": "https://render.albiononline.com/v1/spell/Living Armor.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Living Armor.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Lucent Hawk",
+      "url": "https://render.albiononline.com/v1/spell/Lucent Hawk.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Lucent Hawk.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Lunging Stabs",
+      "url": "https://render.albiononline.com/v1/spell/Lunging Stabs.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Lunging Stabs.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Lunging Strike",
+      "url": "https://render.albiononline.com/v1/spell/Lunging Strike.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Lunging Strike.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Magic Arrow",
+      "url": "https://render.albiononline.com/v1/spell/Magic Arrow.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Magic Arrow.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Magic Force",
+      "url": "https://render.albiononline.com/v1/spell/Magic Force.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Magic Force.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Magic Rune",
+      "url": "https://render.albiononline.com/v1/spell/Magic Rune.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Magic Rune.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Magic Shock",
+      "url": "https://render.albiononline.com/v1/spell/Magic Shock.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Magic Shock.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Magma Sphere",
+      "url": "https://render.albiononline.com/v1/spell/Magma Sphere.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Magma Sphere.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Majestic Smash",
+      "url": "https://render.albiononline.com/v1/spell/Majestic Smash.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Majestic Smash.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Mark of Sacrifice",
+      "url": "https://render.albiononline.com/v1/spell/Mark of Sacrifice.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Mark of Sacrifice.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Mark of the Raven",
+      "url": "https://render.albiononline.com/v1/spell/Mark of the Raven.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Mark of the Raven.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Melting Point",
+      "url": "https://render.albiononline.com/v1/spell/Melting Point.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Melting Point.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Merciless Finish",
+      "url": "https://render.albiononline.com/v1/spell/Merciless Finish.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Merciless Finish.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Mighty Blow",
+      "url": "https://render.albiononline.com/v1/spell/Mighty Blow.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Mighty Blow.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Mortal Agony",
+      "url": "https://render.albiononline.com/v1/spell/Mortal Agony.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Mortal Agony.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Motivating Cleanse",
+      "url": "https://render.albiononline.com/v1/spell/Motivating Cleanse.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Motivating Cleanse.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Mystic Rocks",
+      "url": "https://render.albiononline.com/v1/spell/Mystic Rocks.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Mystic Rocks.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Nasty Wounds",
+      "url": "https://render.albiononline.com/v1/spell/Nasty Wounds.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Nasty Wounds.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Noise Eraser",
+      "url": "https://render.albiononline.com/v1/spell/Noise Eraser.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Noise Eraser.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Obsessive Burst",
+      "url": "https://render.albiononline.com/v1/spell/Obsessive Burst.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Obsessive Burst.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Opening to Hell",
+      "url": "https://render.albiononline.com/v1/spell/Opening to Hell.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Opening to Hell.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Perpetual Energy",
+      "url": "https://render.albiononline.com/v1/spell/Perpetual Energy.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Perpetual Energy.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Pierce Through",
+      "url": "https://render.albiononline.com/v1/spell/Pierce Through.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Pierce Through.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Piercing Arrows",
+      "url": "https://render.albiononline.com/v1/spell/Piercing Arrows.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Piercing Arrows.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Piercing Light",
+      "url": "https://render.albiononline.com/v1/spell/Piercing Light.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Piercing Light.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Poison Cloud",
+      "url": "https://render.albiononline.com/v1/spell/Poison Cloud.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Poison Cloud.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Poisoned Arrow",
+      "url": "https://render.albiononline.com/v1/spell/Poisoned Arrow.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Poisoned Arrow.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Position Swap",
+      "url": "https://render.albiononline.com/v1/spell/Position Swap.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Position Swap.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Positional Drift",
+      "url": "https://render.albiononline.com/v1/spell/Positional Drift.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Positional Drift.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Power Geyser",
+      "url": "https://render.albiononline.com/v1/spell/Power Geyser.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Power Geyser.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Powerful Impact",
+      "url": "https://render.albiononline.com/v1/spell/Powerful Impact.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Powerful Impact.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Protection of Nature",
+      "url": "https://render.albiononline.com/v1/spell/Protection of Nature.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Protection of Nature.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Protection of the Fiends",
+      "url": "https://render.albiononline.com/v1/spell/Protection of the Fiends.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Protection of the Fiends.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Protective Beam",
+      "url": "https://render.albiononline.com/v1/spell/Protective Beam.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Protective Beam.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Pulse Shock",
+      "url": "https://render.albiononline.com/v1/spell/Pulse Shock.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Pulse Shock.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Purging Shield",
+      "url": "https://render.albiononline.com/v1/spell/Purging Shield.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Purging Shield.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Purifying Combination",
+      "url": "https://render.albiononline.com/v1/spell/Purifying Combination.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Purifying Combination.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Purifying Smoke",
+      "url": "https://render.albiononline.com/v1/spell/Purifying Smoke.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Purifying Smoke.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Quick Thinker",
+      "url": "https://render.albiononline.com/v1/spell/Quick Thinker.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Quick Thinker.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "RUSH",
+      "url": "https://render.albiononline.com/v1/spell/RUSH.png?size=217&locale=en",
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "category": "spells",
+      "name": "Rabbit Frenzy",
+      "url": "https://render.albiononline.com/v1/spell/Rabbit Frenzy.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Rabbit Frenzy.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Raging Blades",
+      "url": "https://render.albiononline.com/v1/spell/Raging Blades.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Raging Blades.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Raging Blink",
+      "url": "https://render.albiononline.com/v1/spell/Raging Blink.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Raging Blink.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Raging Storm",
+      "url": "https://render.albiononline.com/v1/spell/Raging Storm.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Raging Storm.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Rain of Arrows",
+      "url": "https://render.albiononline.com/v1/spell/Rain of Arrows.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Rain of Arrows.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Ray of Light",
+      "url": "https://render.albiononline.com/v1/spell/Ray of Light.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Ray of Light.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Razor Cut",
+      "url": "https://render.albiononline.com/v1/spell/Razor Cut.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Razor Cut.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Reality Fissure",
+      "url": "https://render.albiononline.com/v1/spell/Reality Fissure.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Reality Fissure.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Reckless Charge",
+      "url": "https://render.albiononline.com/v1/spell/Reckless Charge.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Reckless Charge.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Refreshing Sprint",
+      "url": "https://render.albiononline.com/v1/spell/Refreshing Sprint.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Refreshing Sprint.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Rejuvenating Breeze",
+      "url": "https://render.albiononline.com/v1/spell/Rejuvenating Breeze.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Rejuvenating Breeze.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Rejuvenating Flower",
+      "url": "https://render.albiononline.com/v1/spell/Rejuvenating Flower.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Rejuvenating Flower.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Rejuvenating Sprint",
+      "url": "https://render.albiononline.com/v1/spell/Rejuvenating Sprint.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Rejuvenating Sprint.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Rending Rage",
+      "url": "https://render.albiononline.com/v1/spell/Rending Rage.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Rending Rage.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Rending Spin",
+      "url": "https://render.albiononline.com/v1/spell/Rending Spin.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Rending Spin.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Rending Strike",
+      "url": "https://render.albiononline.com/v1/spell/Rending Strike.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Rending Strike.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Rip Through",
+      "url": "https://render.albiononline.com/v1/spell/Rip Through.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Rip Through.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Rising Blow",
+      "url": "https://render.albiononline.com/v1/spell/Rising Blow.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Rising Blow.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Root Prison",
+      "url": "https://render.albiononline.com/v1/spell/Root Prison.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Root Prison.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Rooting Smash",
+      "url": "https://render.albiononline.com/v1/spell/Rooting Smash.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Rooting Smash.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Rotten Ground",
+      "url": "https://render.albiononline.com/v1/spell/Rotten Ground.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Rotten Ground.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Royal Banner",
+      "url": "https://render.albiononline.com/v1/spell/Royal Banner.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Royal Banner.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Royal March",
+      "url": "https://render.albiononline.com/v1/spell/Royal March.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Royal March.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Rule Bender",
+      "url": "https://render.albiononline.com/v1/spell/Rule Bender.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Rule Bender.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Runestone Golem Transformation",
+      "url": "https://render.albiononline.com/v1/spell/Runestone Golem Transformation.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Runestone Golem Transformation.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Ruthless Nature",
+      "url": "https://render.albiononline.com/v1/spell/Ruthless Nature.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Ruthless Nature.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Sacred Ground",
+      "url": "https://render.albiononline.com/v1/spell/Sacred Ground.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Sacred Ground.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Sacred Pulse",
+      "url": "https://render.albiononline.com/v1/spell/Sacred Pulse.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Sacred Pulse.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Searing Flame",
+      "url": "https://render.albiononline.com/v1/spell/Searing Flame.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Searing Flame.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Seedling's Bloom",
+      "url": "https://render.albiononline.com/v1/spell/Seedling's Bloom.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. \"/v1/spell/Seedling's Bloom.png?size=217&locale=en\" (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Self Ignition",
+      "url": "https://render.albiononline.com/v1/spell/Self Ignition.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Self Ignition.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Shadow Edge",
+      "url": "https://render.albiononline.com/v1/spell/Shadow Edge.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Shadow Edge.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Shadow Panther Transformation",
+      "url": "https://render.albiononline.com/v1/spell/Shadow Panther Transformation.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Shadow Panther Transformation.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Shed Skin",
+      "url": "https://render.albiononline.com/v1/spell/Shed Skin.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Shed Skin.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Shield Charge",
+      "url": "https://render.albiononline.com/v1/spell/Shield Charge.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Shield Charge.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Shield of Protection",
+      "url": "https://render.albiononline.com/v1/spell/Shield of Protection.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Shield of Protection.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Shrinking Curse",
+      "url": "https://render.albiononline.com/v1/spell/Shrinking Curse.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Shrinking Curse.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Sinister Swipes",
+      "url": "https://render.albiononline.com/v1/spell/Sinister Swipes.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Sinister Swipes.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Slit Throat",
+      "url": "https://render.albiononline.com/v1/spell/Slit Throat.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Slit Throat.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Slow Poison",
+      "url": "https://render.albiononline.com/v1/spell/Slow Poison.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Slow Poison.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Slowing Charge",
+      "url": "https://render.albiononline.com/v1/spell/Slowing Charge.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Slowing Charge.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Snare Charge",
+      "url": "https://render.albiononline.com/v1/spell/Snare Charge.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Snare Charge.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Snipe Shot",
+      "url": "https://render.albiononline.com/v1/spell/Snipe Shot.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Snipe Shot.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Soaring Swipe",
+      "url": "https://render.albiononline.com/v1/spell/Soaring Swipe.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Soaring Swipe.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Soul Chain",
+      "url": "https://render.albiononline.com/v1/spell/Soul Chain.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Soul Chain.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Soul Link",
+      "url": "https://render.albiononline.com/v1/spell/Soul Link.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Soul Link.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Soul Shaker",
+      "url": "https://render.albiononline.com/v1/spell/Soul Shaker.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Soul Shaker.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Soulless Stream",
+      "url": "https://render.albiononline.com/v1/spell/Soulless Stream.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Soulless Stream.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Spear Throw",
+      "url": "https://render.albiononline.com/v1/spell/Spear Throw.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Spear Throw.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Spectral Run",
+      "url": "https://render.albiononline.com/v1/spell/Spectral Run.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Spectral Run.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Spectral Trident",
+      "url": "https://render.albiononline.com/v1/spell/Spectral Trident.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Spectral Trident.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Speed Caster",
+      "url": "https://render.albiononline.com/v1/spell/Speed Caster.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Speed Caster.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Speed Shot",
+      "url": "https://render.albiononline.com/v1/spell/Speed Shot.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Speed Shot.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Spider's Thread",
+      "url": "https://render.albiononline.com/v1/spell/Spider's Thread.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. \"/v1/spell/Spider's Thread.png?size=217&locale=en\" (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Spider's Web",
+      "url": "https://render.albiononline.com/v1/spell/Spider's Web.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. \"/v1/spell/Spider's Web.png?size=217&locale=en\" (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Spinning Blades",
+      "url": "https://render.albiononline.com/v1/spell/Spinning Blades.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Spinning Blades.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Spirit Animal",
+      "url": "https://render.albiononline.com/v1/spell/Spirit Animal.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Spirit Animal.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Spirit Bear Transformation",
+      "url": "https://render.albiononline.com/v1/spell/Spirit Bear Transformation.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Spirit Bear Transformation.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Spirit Spear",
+      "url": "https://render.albiononline.com/v1/spell/Spirit Spear.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Spirit Spear.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Spiritual Seed",
+      "url": "https://render.albiononline.com/v1/spell/Spiritual Seed.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Spiritual Seed.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Spore Burst",
+      "url": "https://render.albiononline.com/v1/spell/Spore Burst.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Spore Burst.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Stone Skin",
+      "url": "https://render.albiononline.com/v1/spell/Stone Skin.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Stone Skin.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Storm Wall",
+      "url": "https://render.albiononline.com/v1/spell/Storm Wall.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Storm Wall.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Stun Run",
+      "url": "https://render.albiononline.com/v1/spell/Stun Run.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Stun Run.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Sunder Armor",
+      "url": "https://render.albiononline.com/v1/spell/Sunder Armor.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Sunder Armor.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Sunder Shot",
+      "url": "https://render.albiononline.com/v1/spell/Sunder Shot.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Sunder Shot.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Sweeping Bolt",
+      "url": "https://render.albiononline.com/v1/spell/Sweeping Bolt.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Sweeping Bolt.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Swift Cut",
+      "url": "https://render.albiononline.com/v1/spell/Swift Cut.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Swift Cut.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Swift Mind",
+      "url": "https://render.albiononline.com/v1/spell/Swift Mind.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Swift Mind.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Sylvian Transformation",
+      "url": "https://render.albiononline.com/v1/spell/Sylvian Transformation.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Sylvian Transformation.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Take Cover!",
+      "url": "https://render.albiononline.com/v1/spell/Take Cover!.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Take Cover!.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Tear Apart",
+      "url": "https://render.albiononline.com/v1/spell/Tear Apart.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Tear Apart.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Tear Open",
+      "url": "https://render.albiononline.com/v1/spell/Tear Open.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Tear Open.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Tectonic Shift",
+      "url": "https://render.albiononline.com/v1/spell/Tectonic Shift.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Tectonic Shift.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Tether Shift",
+      "url": "https://render.albiononline.com/v1/spell/Tether Shift.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Tether Shift.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "The Void",
+      "url": "https://render.albiononline.com/v1/spell/The Void.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/The Void.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Thorn Growth",
+      "url": "https://render.albiononline.com/v1/spell/Thorn Growth.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Thorn Growth.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Threatening Smash",
+      "url": "https://render.albiononline.com/v1/spell/Threatening Smash.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Threatening Smash.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Threatening Strike",
+      "url": "https://render.albiononline.com/v1/spell/Threatening Strike.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Threatening Strike.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Throwing Blades",
+      "url": "https://render.albiononline.com/v1/spell/Throwing Blades.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Throwing Blades.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Time Corridor",
+      "url": "https://render.albiononline.com/v1/spell/Time Corridor.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Time Corridor.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Time Freeze",
+      "url": "https://render.albiononline.com/v1/spell/Time Freeze.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Time Freeze.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Tower Shield",
+      "url": "https://render.albiononline.com/v1/spell/Tower Shield.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Tower Shield.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Toxic Cloud",
+      "url": "https://render.albiononline.com/v1/spell/Toxic Cloud.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Toxic Cloud.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Toxic Crystal Waste",
+      "url": "https://render.albiononline.com/v1/spell/Toxic Crystal Waste.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Toxic Crystal Waste.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Toxic Reaction",
+      "url": "https://render.albiononline.com/v1/spell/Toxic Reaction.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Toxic Reaction.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Tranquilizer Venom",
+      "url": "https://render.albiononline.com/v1/spell/Tranquilizer Venom.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Tranquilizer Venom.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Triple Kick",
+      "url": "https://render.albiononline.com/v1/spell/Triple Kick.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Triple Kick.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Undead Arrows",
+      "url": "https://render.albiononline.com/v1/spell/Undead Arrows.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Undead Arrows.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Unstable Projectile",
+      "url": "https://render.albiononline.com/v1/spell/Unstable Projectile.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Unstable Projectile.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Vault Leap",
+      "url": "https://render.albiononline.com/v1/spell/Vault Leap.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Vault Leap.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Vengeful Sprint",
+      "url": "https://render.albiononline.com/v1/spell/Vengeful Sprint.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Vengeful Sprint.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Vicious Barrage",
+      "url": "https://render.albiononline.com/v1/spell/Vicious Barrage.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Vicious Barrage.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Vile Curse",
+      "url": "https://render.albiononline.com/v1/spell/Vile Curse.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Vile Curse.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Wall of Flames",
+      "url": "https://render.albiononline.com/v1/spell/Wall of Flames.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Wall of Flames.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Well of Life",
+      "url": "https://render.albiononline.com/v1/spell/Well of Life.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Well of Life.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Werewolf Transformation",
+      "url": "https://render.albiononline.com/v1/spell/Werewolf Transformation.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Werewolf Transformation.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Whirling Strikes",
+      "url": "https://render.albiononline.com/v1/spell/Whirling Strikes.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Whirling Strikes.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Wild Onslaught",
+      "url": "https://render.albiononline.com/v1/spell/Wild Onslaught.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Wild Onslaught.png?size=217&locale=en' (found at least ' ')"
+    },
+    {
+      "category": "spells",
+      "name": "Wind Wall",
+      "url": "https://render.albiononline.com/v1/spell/Wind Wall.png?size=217&locale=en",
+      "ok": false,
+      "error": "URL can't contain control characters. '/v1/spell/Wind Wall.png?size=217&locale=en' (found at least ' ')"
+    }
+  ]
+}
